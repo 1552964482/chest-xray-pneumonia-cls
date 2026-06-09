@@ -1,0 +1,17 @@
+{
+  "best_val_auc": 0.9943298969072165,
+  "test_loss": 0.2757870480475962,
+  "test_acc": 0.9627906976744186,
+  "test_auc": 0.9946261398176292,
+  "test_auprc": 0.997974186866289,
+  "test_precision": 0.972457627118644,
+  "test_ppv": 0.972457627118644,
+  "test_npv": 0.9364161849710982,
+  "test_recall": 0.9765957446808511,
+  "test_f1": 0.9745222929936306,
+  "test_specificity": 0.9257142857142857,
+  "selected_threshold": 0.01,
+  "threshold_mode": "f1",
+  "target_recall": 0.95,
+  "hflip_enabled": false
+}
