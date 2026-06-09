@@ -1,0 +1,50 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# Model weights and outputs
+outputs/
+checkpoints/
+*.pt
+*.pth
+
+# Dataset (too large, download separately)
+archive/
+
+# PPT and presentation materials
+ppt_ai_materials_20260512/
+presentation_work/
+ppt_ai_materials_20260512.zip
+PPT_讲稿与项目一致性修改清单.md
+
+# LaTeX report and templates
+latex_report/
+latex_template/
+latex_template_reextract_20260608/
+LaTeX论文格式问题检查.md
+Latex中文模板.rar
+
+# Submission packages
+submission_package_20260512/
+submission_package_20260512.rar
+
+# Speech and defense materials
+答辩理解手册.md
+第5_6部分汇报讲稿.md
+
+# Other reports (not needed for code)
+FINAL_REPORT_MAINLINE.md
+EXPERIMENT_REDESIGN_PROTOCOL_V1.md
+PROJECT_REPLAN.md
+
+# IDE
+.vscode/
+.codex_deps/
+
+# OS
+.DS_Store
+Thumbs.db

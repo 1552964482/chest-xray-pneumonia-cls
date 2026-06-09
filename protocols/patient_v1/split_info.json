@@ -1,0 +1,110 @@
+{
+  "src_root": "D:\\作业\\知识发现作业\\archive\\chest_xray",
+  "protocol_dir": "D:\\作业\\知识发现作业\\protocols\\patient_v1",
+  "strategy": "patient_aware_manifest_protocol",
+  "group_key": "group_id",
+  "group_key_note": "filename-derived patient/series identifier",
+  "seed": 42,
+  "search_seeds": 8,
+  "target_ratios": {
+    "val_overall": 0.12,
+    "test_overall": 0.11
+  },
+  "selected_splitters": {
+    "test": {
+      "seed": 43,
+      "n_splits": 9,
+      "fold_id": 6,
+      "score": 0.0038340702799947134
+    },
+    "val": {
+      "seed": 144,
+      "n_splits": 7,
+      "fold_id": 2,
+      "score": 0.02222897451589057
+    }
+  },
+  "source_dataset": {
+    "n_samples": 5856,
+    "n_groups": 3118,
+    "label_counts": {
+      "NORMAL": 1583,
+      "PNEUMONIA": 4273
+    },
+    "group_overlap_by_source_split": {
+      "train__val": {
+        "count": 0,
+        "examples": []
+      },
+      "train__test": {
+        "count": 170,
+        "examples": [
+          "person-1",
+          "person-10",
+          "person-100",
+          "person-101",
+          "person-102",
+          "person-103",
+          "person-104",
+          "person-108",
+          "person-109",
+          "person-11",
+          "person-110",
+          "person-111",
+          "person-112",
+          "person-113",
+          "person-114",
+          "person-117",
+          "person-118",
+          "person-119",
+          "person-120",
+          "person-122"
+        ]
+      },
+      "val__test": {
+        "count": 0,
+        "examples": []
+      }
+    }
+  },
+  "protocol_splits": {
+    "train": {
+      "n_samples": 4502,
+      "n_groups": 2374,
+      "label_counts": {
+        "NORMAL": 1214,
+        "PNEUMONIA": 3288
+      }
+    },
+    "val": {
+      "n_samples": 709,
+      "n_groups": 396,
+      "label_counts": {
+        "NORMAL": 194,
+        "PNEUMONIA": 515
+      }
+    },
+    "test": {
+      "n_samples": 645,
+      "n_groups": 348,
+      "label_counts": {
+        "NORMAL": 175,
+        "PNEUMONIA": 470
+      }
+    }
+  },
+  "protocol_group_overlap": {
+    "train__val": {
+      "count": 0,
+      "examples": []
+    },
+    "train__test": {
+      "count": 0,
+      "examples": []
+    },
+    "val__test": {
+      "count": 0,
+      "examples": []
+    }
+  }
+}
